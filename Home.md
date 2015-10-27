@@ -3,7 +3,8 @@
   
 **AetherPlayer**是一个类CD的轻量HTML5播放器，特别适合博客及个人站点使用。  
 它漂亮得不像……咳，这边吹牛的话就不说了。  
-安装AetherPlayer简单到只需要为你的文件添加一行代码。 
+安装AetherPlayer简单到只需要为你的文件添加一行代码。  
+[查看DEMO](http://2ndrenais.com/aetherplayer/index.html)
 #特点
 * 自动加载 : 只需要添加引导文件，剩余的都会在运行时自动加载。
 * 延迟加载 : 所有AetherPlayer相关文件都会在你原有页面全部完成后才会加载，完全不必担心影响原有页面的加载速度。
@@ -26,6 +27,4 @@
   提示:在这之前你可以在`js/AetherPlayer.js`中更改相关初始配置。
 #许可证
 AetherPlayer使用GPLv2许可证, 查看LICENCE文件以获得更多信息。
-#案例
-http://2ndrenais.com/aetherplayer/index.html
 
