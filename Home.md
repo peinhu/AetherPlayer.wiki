@@ -15,13 +15,13 @@
 #用法
 0) 把整个文件夹拷贝到你的项目中，你可以把它放到任意位置。  
 
-1) 将`AetherPlayer_bootstrap.js`引入到你想要添加AetherPlayer的页面文件, 然后给它一个名为`aetherplayer-bootstrap`的id。 AetherPlayer相当智能以至于它能够自动为你导入剩余的文件。  
+1) 将`AetherPlayer_bootstrap.js`引入到你想要添加AetherPlayer的页面文件, AetherPlayer相当智能以至于它能够自动为你导入剩余的文件。  
   
-  例 `<script src="assets/aetherplayer/js/AetherPlayer_bootstrap.js" id="aetherplayer-bootstrap"></script>`  
+  例 `<script src="assets/aetherplayer/js/AetherPlayer_bootstrap.js"></script>`  
 
 2) 在`js/playlist.js`中编辑播放列表。  
   
-  例 `var playList=[{'artist':'Adele','songName':'rolling in the deep','songURL':'http://www.xxx.com/path/to/song/rolling_in_the_deep.mp3','songAlbum':'http://www.xxx.com/path/to/album/rolling_in_the_deep.jpg'},];`  
+  例 `var playList=[{'artist':'Adele','songName':'rolling in the deep','songURL':'http://www.xxx.com/path/to/song/rolling_in_the_deep.mp3','songCover':'http://www.xxx.com/path/to/album/rolling_in_the_deep.jpg'},];`  
 
 3) 享受音乐吧:)  
   
